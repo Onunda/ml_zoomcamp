@@ -4,6 +4,8 @@
 
 I implemented: 
 - A Spotify Track Popularity Predictor 
+
+I also : 
 - Did EDA, Metrics and Model evaluation for prediction
 - Deployed my application on Render as cost effective alternative
 
